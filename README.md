@@ -19,7 +19,6 @@ Projede GCAT SATCAT uzay nesneleri kataloğu kullanılmıştır.
 
 - Toplam kayıt sayısı: **69.999**
 - Ham özellik sayısı: **42**
-- Veri seti tarihi: **9 Kasım 2026**
 
 Sınıflandırma probleminde dört nesne sınıfı kullanılmıştır:
 
